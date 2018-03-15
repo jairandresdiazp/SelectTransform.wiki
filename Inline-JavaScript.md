@@ -1,6 +1,6 @@
 # inline javaScript
 
-You can concatenate multiple items and arrays into a single array using the #concat operator.
+You can use ANY native javascript expression inside the template.
 
 ```js
 var data = {

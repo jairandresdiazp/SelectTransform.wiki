@@ -1,4 +1,4 @@
-# basic
+# loop
 
 Use #each to iterate through items
 

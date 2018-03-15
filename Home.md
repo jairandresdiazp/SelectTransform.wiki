@@ -1,12 +1,13 @@
 # ST
 
+It is based on the original package [st.js](https://github.com/SelectTransform/st.js)
+
 JSON Selector + Transformer
 
 - Website: [https://jairandresdiazp.github.io/SelectTransform/](https://jairandresdiazp.github.io/SelectTransform/)
+- Editor: [https://jairandresdiazp.github.io/SelectTransform/EditorTemplate/EditorTemplate](https://jairandresdiazp.github.io/SelectTransform/EditorTemplate/EditorTemplate)
 
----
-
-![preview](https://gliechtenstein.github.io/images/st.gif)
+![preview](https://raw.githubusercontent.com/jairandresdiazp/SelectTransform/master/demo.gif)
 
 1. **Select:** Query any JSON tree to select exactly the subtree you are looking for.
 2. **Transform:** Transform any JSON object to another by parsing with a template, also written in JSON
@@ -194,13 +195,16 @@ this function allow send post and return data of dataset extern
 | Headers | arrangement with the following structure that represents the header of the POST to send, by default it is assigned "Content-Type", "application / json" the others must be specified if not required you must send null, eg [{'name':'key','value':'123571253'}] | yes|
 | body | body of the request in JSON format if it does not exist, do not send the value eg httpPost ('url', null)}} | not|
 
-in case of requiring values of the data as parameter of the function use the syntax [[data]]  httpPost('[[id]]',null)
+in case of requiring values of the data as parameter of the function use the syntax
+in case of requiring values of the data as parameter of the function use the syntax
 
-#### example
+```js
+[[data]]  httpPost('[[id]]',null)
+``` 
+
+### example
 
 httpPost('webhook/860001619',[{'name':'key','value':'123571253'}],{'value':122})
-
----
 
 # Usage
 
@@ -241,6 +245,4 @@ const parsed = ST.select({ "items": [1,2,3,4] })
                 .root();
 ```
 
-### Learn more at [selecttransform.github.io/site](https://selecttransform.github.io/site)
-
-
+### Learn more at [https://github.com/jairandresdiazp/SelectTransform/wiki](https://github.com/jairandresdiazp/SelectTransform/wiki)

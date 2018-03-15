@@ -1,5 +1,7 @@
 # conditional
 
+Use #if/#elseif/#else to selectively fill out a template
+
 ```js
 var template = {
   "response": [{

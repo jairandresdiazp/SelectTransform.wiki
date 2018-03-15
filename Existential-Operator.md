@@ -1,6 +1,6 @@
-# conditional
+# existential operator
 
-Use #if/#elseif/#else to selectively fill out a template
+You can use the existential operator #? to exclude an attribute altogether if the template evaluates to a falsy value.
 
 ```js
 var data = {

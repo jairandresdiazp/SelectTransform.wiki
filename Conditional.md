@@ -21,7 +21,13 @@ var data = {
   "spicy": 8
 }
 ```
+> Select and transform
 
+```js
+ST.select(template)
+    .transform(data)
+    .root();
+```
 > Get the result
 
 ```js

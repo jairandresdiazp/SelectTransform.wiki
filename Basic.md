@@ -1,5 +1,7 @@
 # basic
 
+Use {{ }} notation to fill out a template with data to generate a new JSON
+
 ```js
 var template = {
   "menu": {

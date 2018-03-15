@@ -1,4 +1,4 @@
-# concat
+# $index
 
 You can use a special variable named $index within #each loops.
 
